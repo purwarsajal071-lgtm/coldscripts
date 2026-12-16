@@ -1,0 +1,23 @@
+            .-----------------------.
+           /                         \
+          |    .-----------------.    |
+          |    |  [  J A C O B  ] |    |
+          |    '-----------------'    |
+          |                           |
+          |     .---------------.     |
+          |     |               |     |
+          |     |               |     |
+          |     |               | (o) |
+          |     |               |     |
+          |     |               |     |
+          |_____|_______________|_____|
+
+You are Mike. Returning home after a month-long tour, you are
+met with unsettling news: your closest friend and fellow Nordic
+scholar, Jacob, vanished twenty-five days ago without a word.
+Determined to trace his steps, you push open the unlocked door
+to his quiet flat, where the air still smells faintly of stale
+coffee and old parchment.
+
+Search Jacob's room (`ls`, `cd`, `cat`) to uncover where he went.
+================================================================
