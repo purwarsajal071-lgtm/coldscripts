@@ -1,0 +1,25 @@
+           /\       /\            /\        /\
+          /  \     /  \    /\    /  \      /  \
+         / /\ \   / /\ \  /  \  / /\ \    / /\ \
+        /_/  \_\ /_/  \_\/ /\ \/_/  \_\  /_/  \_\
+           ||       ||  /_/  \_\  ||        ||
+      /\   ||   /\  ||     ||     ||   /\   ||
+     /  \      /  \      _ || _       /  \
+    / /\ \    / /\ \    /  ::  \     / /\ \
+   /_/  \_\  /_/  \_\  /   ::   \   /_/  \_\
+      ||        ||    /    ..    \     ||
+   ~~~||~~~~~~~~||~~~/____....____\~~~~||~~~
+
+The coordinates lead you off the last paved road and straight into
+a breathless stretch of northern woods. Towering pines blot out
+the fading sky, and a low damp chill clings to your collar.
+
+Your camping pack sits heavy on your shoulders—a brass lighter,
+protein bars, bottled water, coiled rope, a spare torch, and the
+worn Nordic book whose margins still carry Jacob's hurried ink.
+No signal. No footprints that look fresh. Just silence watching
+back from between the trunks.
+
+Jacob came here looking for a portal. Search the surrounding
+area (`ls`, `cd`, `cat`) before night takes the forest completely.
+==================================================================
