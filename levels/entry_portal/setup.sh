@@ -486,7 +486,7 @@ Above stretches a pale twilight sky; around you rolls an endless frozen
 waste with no horizon in sight.
 
 Next location: far_winter
-Coordinates:   v8K2qR9mX4pZ
+Password:      v8K2qR9mX4pZ
 
 (Enter with: su - far_winter)
 EOT
@@ -626,6 +626,16 @@ Addendum: Survey crew reported persistent ground vibration at shallow
 depth and total loss of compass reliability inside the eastern cut.
 All heavy equipment is to remain unmoved until further review.
 -------------------------------------------------------------------
+EOT
+
+cat << 'EOT' > "$BASE/6_unfinished_mine/worker_note.txt"
+A torn scrap of graph paper pinned beside the forestry notice, smudged
+with coal dust and shaky pencil:
+
+"Foreman says pack the tools and don't look back. Half the crew keeps
+walking right past things that are already here—like the rocks play
+tricks on your eyes. Some things aren't in plain view. Look closer
+before you decide a place is empty."
 EOT
 
 # --- Ownership & Permissions ---
